@@ -1,0 +1,4 @@
+category,description
+intent_boundary,Semantically similar intents are confused
+lexical_variation,Misspellings and wording variation can contribute to failures
+data_or_label_issue,Duplicate or template structure can affect evaluation and learning

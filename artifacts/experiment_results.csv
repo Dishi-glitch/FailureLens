@@ -1,0 +1,3 @@
+experiment,status,notes
+baseline,documented,TF-IDF plus Logistic Regression baseline used by FailureLens
+controlled_comparison,planned,Run controlled comparisons before claiming a causal improvement

@@ -1,0 +1,9 @@
+{
+  "dataset_rows": 26872,
+  "intent_classes": 27,
+  "raw_duplicate_instructions": 2237,
+  "unique_normalized_templates": 24120,
+  "repeated_normalized_templates": 2752,
+  "missing_values": 0,
+  "notes": "Compact project-summary artifact. It records documented FailureLens dataset analysis rather than a full row-level export."
+}

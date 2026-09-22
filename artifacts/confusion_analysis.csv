@@ -1,0 +1,4 @@
+actual,predicted,description
+get_invoice,check_invoice,Recurring invoice-vs-check-invoice confusion observed in FailureLens analysis
+cancel_order,change_order,Recurring cancel-vs-change-order confusion observed in FailureLens analysis
+create_account,delete_account,Recurring create-vs-delete-account confusion observed in FailureLens analysis

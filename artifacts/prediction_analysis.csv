@@ -1,0 +1,3 @@
+scope,metric,value,notes
+validation,accuracy,0.9911,Documented baseline accuracy is approximately 99.11 percent
+validation,classes,27,Customer-intent classification task
